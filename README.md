@@ -3,8 +3,9 @@
 [![Checks](https://github.com/IcaroRamosDM/proc_counter/actions/workflows/checks.yml/badge.svg)](https://github.com/IcaroRamosDM/proc_counter/actions/workflows/checks.yml)
 
 An educational kernel module exposing an integer and synchronized counters at
-/proc/proc_counter. The canonical implementation is proc_counter.c;
-[the Portuguese guide](docs/COMO_FUNCIONA.md) explains the code.
+`/proc/proc_counter`. See [how the module works](docs/HOW_IT_WORKS.md)
+for a walkthrough of [the implementation](proc_counter.c).
+The guide is also available in [Brazilian Portuguese](docs/COMO_FUNCIONA.md).
 
 ## Interface
 
